@@ -1,3 +1,4 @@
+
 # Personal AI Secretary (FastAPI + Telegram + GPT + Notion)
 
 codex.md 기반으로 만든 템플릿입니다. API 키/DB ID만 채우면 바로 E2E를 붙일 수 있습니다.
